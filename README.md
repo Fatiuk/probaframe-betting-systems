@@ -6,6 +6,8 @@ numbers.
 
 Interactive version with charts and calculators: **[probaframe.com/research/betting-systems](https://probaframe.com/research/betting-systems)**
 
+The same files on Kaggle: [Do Betting Systems Work? 8 Systems × 10K Sessions](https://www.kaggle.com/datasets/vfdvdfdfvdfvdf/do-betting-systems-work-8-systems-10k-sessions)
+
 ## The question
 
 Every session starts with $100 and a $1 base bet and stops at $150 (the goal), when the balance cannot cover the next bet,
