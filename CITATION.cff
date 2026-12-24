@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "8 betting systems × 10,000 sessions: who turns $100 into $150?"
+type: dataset
+authors:
+  - name: ProbaFrame
+date-released: 2026-12-11
+url: "https://probaframe.com/research/betting-systems"
+repository: "https://github.com/Fatiuk/probaframe-betting-systems"
+license: CC-BY-4.0
+keywords:
+  - betting systems
+  - Martingale
+  - roulette
+  - crash game
+  - Monte Carlo simulation
